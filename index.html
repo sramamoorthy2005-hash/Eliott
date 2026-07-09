@@ -15,6 +15,7 @@
             text-decoration: underline ;
             text-decoration-color: black;
         }
+       
         .py-6{
             padding: 0.5rem 8rem;
         }
@@ -94,6 +95,11 @@
         .form-label{
             color: rgb(246, 228, 228);
         }
+        .nav-link.active{
+            color: black;
+            text-decoration: underline black;
+        }
+        
     </style>
 </head>
 <body>
@@ -105,18 +111,18 @@
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                     </button>
-                    <div class="collapse navbar-collapse" id="navbarNav">
+                    <div class="collapse navbar-collapse " id="navbarNav">
                         <ul class="navbar-nav mx-auto gap-3">
-                            <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">Work</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">About</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">Reviews</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
-                            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#service">Services</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#portfolio">Work</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#rating">Reviews</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                         </ul>
                     </div>                    
                     <div>
-                        <p class="px-4 py-1 rounded-pill bg-orange text-light pointer">Hire me <i class="fa-solid fa-arrow-right text-light"></i></p>
+                        <p class="px-4 py-1 rounded-pill bg-orange text-light pointer" id="hireme"><a href="#contact" class="text-decoration-none text-light">Hire me <i class="fa-solid fa-arrow-right text-light"></i></a></p>
                     </div>
                 </nav>
             </div>
@@ -130,8 +136,8 @@
                     <h3 class="display-4 fw-bold mb-4">Hi, I'm <span class="text-orange">Eliott</span></h3>
                     <p class="text-muted fs-5 w-75">Freelance <span class="text-black">UI/UX Designer & Frontend Developer</span>. I design and build digital products that people love to use — fast, clean, and accessible</p>
                     <div class="d-flex gap-3 mt-5">
-                        <p class="py-2 px-4 bg-dark text-light rounded-pill pointer my-hover">View my work <i class="fa-solid fa-angle-down"></i></p>
-                        <p class="py-2 px-4 border rounded-pill pointer">Get in touch</p>
+                        <p class="py-2 px-4 bg-dark text-light rounded-pill pointer my-hover"><a href="#portfolio" class="text-decoration-none text-light">View my work <i class="fa-solid fa-angle-down"></i></a></p>
+                        <p class="py-2 px-4 border rounded-pill pointer "><a href="#contact" class="text-decoration-none text-black">Get in touch</a></p>
                     </div>
                     <div class="d-flex gap-3 mt-5"  >
                         <div>
@@ -162,7 +168,7 @@
         </div>
 
         <!-- Service Page -->
-        <div class="container-fluid  py-6 ptb-7">
+        <div class="container-fluid  py-6 ptb-7" id="service">
             <div class="container">
                 <p class="text-orange">SOCIAL PROFF</p>
                 <h1 class=" fw-bold mb-5">Services</h1>
@@ -196,7 +202,7 @@
          
 
         <!-- portfolio page -->
-        <div class="container-fluid py-6 ptb-7 ">
+        <div class="container-fluid py-6 ptb-7 " id="portfolio">
             <div class="container">
                 <p class="text-orange">PORTFOLIO</p>
                 <div class="d-flex align-items-center justify-content-between">
@@ -259,7 +265,7 @@
         </div>
 
         <!-- About page -->
-        <div class="container-fluid py-6 ptb-7 servicePagebackroundcolor">
+        <div class="container-fluid py-6 ptb-7 servicePagebackroundcolor" id="about">
             <div class="row  container">
                 <div class="col-12 col-md-6">
                     <div class="heightimg w-75">
@@ -291,7 +297,7 @@
         </div>
 
         <!-- Rating page -->
-        <div class="container-fluid  py-6 ptb-7">
+        <div class="container-fluid  py-6 ptb-7" id="rating">
             <div class="container">
                 <p class="text-orange">Social proof</p>
                 <h1 class=" fw-bold mb-5">What clients say</h1>
@@ -360,7 +366,7 @@
         </div>
 
         <!-- blog page -->
-        <div class="container-fluid servicePagebackroundcolor py-6 ptb-7">
+        <div class="container-fluid servicePagebackroundcolor py-6 ptb-7" id="blog">
             <div class="container">
                 <p class="text-orange">THOUGHTS</p>
                 <h1 class="fw-bold">From the blog</h1>
@@ -422,8 +428,8 @@
          </div>
 
         <!--Get in touch -->
-        <div class="container-fluid get ptb-7 ">
-            <div class="row container  p-5 rounded-5  " style="background-color: rgb(24 24 27 );">
+        <div class="container-fluid get ptb-7 " id="contact">
+            <div class="row container  p-5 rounded-5  " style="background-color: rgb(24 24 27 ); background-image: radial-gradient(circle at 98% 90%, rgba(255,107,53,0.2), transparent);">
                 <div class="col-12 col-md-6 " >
                     <p class="text-orange">GET IN TOUCH</p>
                     <h1 class="fw-bold text-light " >Let's work <br> together</h1>
@@ -490,5 +496,31 @@
          </div>
     </section>   
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+        const navs=document.querySelectorAll('.nav-link');
+        const sections=document.querySelectorAll('#service,#portfolio,#about,#rating,#blog,#contact');
+        
+        
+
+        window.addEventListener('scroll',()=>{
+            let current ='';
+            sections.forEach((section)=>{
+                const sectionTop =section.offsetTop-100;
+                const sectionHeight=section.clientHeight;
+
+                if(window.scrollY>=sectionTop&&window.scrollY<sectionTop+sectionHeight){
+                current=section.id;
+            }
+            });
+            navs.forEach((link)=>{
+                link.classList.remove('active');
+                if(link.getAttribute('href')==='#'+current){
+                    link.classList.add('active');
+                }
+            });
+        })
+
+        
+    </script>
 </body>
 </html>
