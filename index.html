@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .text-hoverunderline:hover{
+            text-decoration: underline ;
+            text-decoration-color: black;
+        }
+        .py-6{
+            padding: 0.5rem 8rem;
+        }
+        .get{
+            padding: 0.5rem 13rem;
+        }
+        .ptb-7{
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        .mt-6{
+            margin-top: 6rem;
+        }
+        .mb-6{
+            margin-bottom: 5%;
+        }
+        .bg-orange{
+            background-color: rgb(255 107 43);
+        }
+        .text-orange{
+            color: rgb(255, 106, 0);
+        }
+        .pointer{
+            cursor: pointer;
+        }
+        .my-hover:hover {
+            opacity: 0.8;
+        }
+        .w-1{
+            width: 38px;
+            height: 38px;
+        }
+        .servicePagebackroundcolor{
+            background-color: rgb(250 250 250);
+        }
+        .hoverborder:hover{
+            border: 1px solid red;
+            transform: translateY(-12px);
+        }
+        .textOrange-title:hover{
+            color: rgb(245, 124, 19);
+        }
+       .widthService{
+            width: 93%;
+       }
+        .shadow{
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            transition: .3s;
+        }
+        
+        .bg-secondary-emphasis{
+            background-color: rgb(211, 211, 211);
+        }
+        .heightimg{
+            height: 28rem;
+        }
+        .bottomminus{
+            bottom: -30px;
+            left: -25px;
+        }
+        
+        /* backround light orange  */
+        .bg-lightOrange{
+            background-color:rgb(255, 237, 231);
+        }
+        .bg-lightblack{
+            background-color: rgb(88, 88, 88);
+        }
+        .bg-getblack{
+            background-color: rgb(63 63 70);
+            border-color: rgb(101, 101, 104);
+            opacity: 1;
+        }
+        input::placeholder{
+            color: rgb(246, 228, 228);
+        }
+        .form-label{
+            color: rgb(246, 228, 228);
+        }
+    </style>
+</head>
+<body>
+    <section class="container-fluid " >
+        <div class="py-6 sticky-top bg-light ">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg align-items-baseline " >
+                    <a class="navbar-brand fw-bold  " href="#">eli<span class="text-orange">ott</span></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav mx-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Work</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Reviews</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                        </ul>
+                    </div>                    
+                    <div>
+                        <p class="px-4 py-1 rounded-pill bg-orange text-light pointer">Hire me <i class="fa-solid fa-arrow-right text-light"></i></p>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Home Page -->
+        <div class="container-fluid mb-6 py-6">
+            <div class="row container mt-6">
+                <div class="col-12 col-lg-7">
+                    <p class="text-orange">AVAILABLE FOR WORK</p>
+                    <h3 class="display-4 fw-bold mb-4">Hi, I'm <span class="text-orange">Eliott</span></h3>
+                    <p class="text-muted fs-5 w-75">Freelance <span class="text-black">UI/UX Designer & Frontend Developer</span>. I design and build digital products that people love to use — fast, clean, and accessible</p>
+                    <div class="d-flex gap-3 mt-5">
+                        <p class="py-2 px-4 bg-dark text-light rounded-pill pointer my-hover">View my work <i class="fa-solid fa-angle-down"></i></p>
+                        <p class="py-2 px-4 border rounded-pill pointer">Get in touch</p>
+                    </div>
+                    <div class="d-flex gap-3 mt-5"  >
+                        <div>
+                            <h3 class="fw-bold mb-0">34+</h3>
+                            <p class="text-muted small">Projects done</p>
+                        </div>
+                        <div>
+                            <h3 class="fw-bold mb-0">21+</h3>
+                            <p class="text-muted small">Happy clients</p>
+                        </div>
+                        <div >
+                            <h3 class="fw-bold mb-0">5y</h3>
+                            <p class="text-muted small">Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-5">
+                    <div class="position-relative">
+                        <div class="heightimg w-100">
+                        <img src="./img/photo-1507003211169-0a1dd7228f2d.jpg" class="rounded-5 object-fit-cover" width="100%" height="100%" alt="">
+                        <p class="position-absolute bottomminus py-2 px-4 bg-orange rounded-pill text-light">Open to Projects</p>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Service Page -->
+        <div class="container-fluid  py-6 ptb-7">
+            <div class="container">
+                <p class="text-orange">SOCIAL PROFF</p>
+                <h1 class=" fw-bold mb-5">Services</h1>
+                <div class="row pt-7 d-flex ">
+                    
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card p-4 widthService hoverborder shadow">
+                            <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightOrange w-1 text-orange mb-4"><i class="fa-solid fa-desktop fs-5" ></i></div>
+                            <h5 class="fw-bold">UI/UX Design</h5>
+                            <p class="text-secondary">From wireframes to polished Figma prototypes. Intuitive, visually compelling interfaces that convert visitors into users and put usability first.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card p-4 widthService hoverborder shadow bg-dark">
+                            <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightOrange w-1 text-orange mb-4 "><i class="fa-solid fa-code fs-5"></i></div>
+                            <h5 class="fw-bold text-light">Frontend Dev</h5>
+                            <p class="text-secondary ">Production-grade code with Tailwind CSS and Alpine.js. Pixel-perfect, fully responsive, SEO-friendly and blazing fast — no bloat, no heavy frameworks.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card p-4 widthService hoverborder shadow">
+                            <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightOrange w-1 text-orange mb-4"><i class="fa-solid fa-chart-pie fs-5"></i></div>
+                            <h5 class="fw-bold">Landing Pages</h5>
+                            <p class="text-secondary">High-converting pages for SaaS, apps and personal brands. Designed to communicate value instantly and drive action from the first scroll.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+         
+
+        <!-- portfolio page -->
+        <div class="container-fluid py-6 ptb-7 ">
+            <div class="container">
+                <p class="text-orange">PORTFOLIO</p>
+                <div class="d-flex align-items-center justify-content-between">
+                <h1 class="fw-bold">Selected work</h1>
+                <p>All projects <i class="fa-solid fa-arrow-right text-secondary fs-6"></i></p>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-12 col-md-6">
+                        <div class="card servicePagebackroundcolor shadow hoverborder" style="width: 100%;height: 100%;">
+                            <div style="height: 22rem;">
+                                <img src="./img/portfolio1.jpg " class="card-img-top w-100 h-100 object-fit-cover" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <div class="d-flex gap-3">
+                                    <p class="small text-orange border rounded-pill  px-3 py-1 bg-lightOrange ">SaaS</p>
+                                    <p class="small text-muted bg-secondary-emphasis border rounded-pill  px-3 py-1">Figma</p>
+                                    <p class="small text-muted bg-secondary-emphasis border rounded-pill  px-3 py-1">Tailwind</p>
+                                </div>
+                                <h5 class="card-title fw-bold">Novu — SaaS Dashboard</h5>
+                                <p class="card-text text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi quis, odit nam aperiam fugiat optio libero. Nisi, minus officiis eius odio tempora velit fugit at, id labore ut libero reiciendis!</p>
+                                <p class=" text-muted">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa ducimus repudiandae eligendi veritatis dicta quo fuga fugiat autem tempore perspiciatis illo doloremque est labore, molestiae eius, voluptatum ex aut quibusdam.</p>
+                                <p class=" text-muted mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur neque ipsum eveniet eligendi dolores, dicta beatae? Velit iusto nemo praesentium architecto, ipsa excepturi facere quisquam, reprehenderit a cumque sapiente? Laudantium!</p>
+                                <a href="#" class="text-decoration-none "><p class="text-black text-hoverunderline">View case sudy <i class="fa-solid fa-arrow-right text-secondary text-black" style="font-size:13px;"></i></p></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        
+                        <div class="card servicePagebackroundcolor shadow hoverborder" style="width: 100%; height: 50%;">
+                            <div style="height: 13rem;">
+                                <img src="./img/portfolio2.jpg" class="card-img-top w-100 h-100 object-fit-cover" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <div class="d-flex gap-3">
+                                    <p class="small text-orange border rounded-pill  px-3 py-1 bg-lightOrange ">Fintech</p>
+                                    <p class="small text-muted bg-secondary-emphasis border rounded-pill  px-3 py-1">Landing page</p>
+                                </div>
+                                <h5 class="card-title fw-bold">Finlo — Fintech App</h5>
+                                <p class="card-text text-muted">Marketing site and onboarding flow for a personal finance app targeting young professionals. Tailwind CSS + Alpine.js..</p>
+                                <a href="#" class="text-decoration-none "><p class="text-black text-hoverunderline">View case sudy <i class="fa-solid fa-arrow-right text-secondary text-black" style="font-size:13px;"></i></p></a>
+                            </div>
+                        </div>
+                        <div class="card servicePagebackroundcolor shadow hoverborder mt-3" style="width: 100%;">
+                            <div style="height: 12rem;">
+                                <img src="./img/portfolio3.jpg" class="card-img-top w-100 h-100 object-fit-cover" alt="...">
+                            </div>
+                            <div class="card-body">
+                                 <div class="d-flex gap-3">
+                                    <p class="small text-orange border rounded-pill  px-3 py-1 bg-lightOrange ">Fintech</p>
+                                    <p class="small text-muted bg-secondary-emphasis border rounded-pill  px-3 py-1">Landing page</p>
+                                </div>
+                                <h5 class="card-title fw-bold">Orea — Creative Agency</h5>
+                                <p class="card-text text-muted">Bold editorial site for a Paris-based branding studio. Scroll-driven animations and custom cursor to match their premium positioning.</p>
+                                <a href="#" class="text-decoration-none "><p class="text-black text-hoverunderline">View case sudy <i class="fa-solid fa-arrow-right text-secondary text-black" style="font-size:13px;"></i></p></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About page -->
+        <div class="container-fluid py-6 ptb-7 servicePagebackroundcolor">
+            <div class="row  container">
+                <div class="col-12 col-md-6">
+                    <div class="heightimg w-75">
+                        <img src="./img/photo-1507003211169-0a1dd7228f2d.jpg" class="rounded-5 object-fit-cover" width="100%" height="100%" alt="">        
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 ">
+                    <p class="text-orange">About me</p>
+                    <h1 class="fw-bold">A bit about who I am</h1>
+                    <p>I'm Eliott, a freelance designer and frontend developer based in Paris with 5 years of experience shipping digital products for startups, agencies, and scale-ups across Europe. I thrive at the intersection of great design and clean code.</p>
+                    <p>I believe great interfaces are invisible — they get out of the user's way. My work is fast, accessible and built to last. When I'm not coding, you'll find me hiking or hunting for a good espresso.</p>
+
+                    <br>
+                    <p>Stack & tools</p>
+                    <div class="d-flex gap-3">
+                        <p class="small text-muted  border rounded-pill  px-3 py-1">Tailwind CSS</p>
+                        <p class="small text-muted  border rounded-pill  px-3 py-1">Alpine.js</p>
+                        <p class="small text-muted  border rounded-pill  px-3 py-1">Figma</p>
+                        <p class="small text-muted  border rounded-pill  px-3 py-1">HTML / CSS</p>
+                        <p class="small text-muted  border rounded-pill  px-3 py-1">JavaScript</p> 
+                    </div>
+                    <div class="d-flex gap-3">
+                        <p class="small text-muted  border rounded-pill  px-3 py-1">Symfony</p>
+                        <p class="small text-muted  border rounded-pill  px-3 py-1">Framer</p>
+                        <p class="small text-muted  border rounded-pill  px-3 py-1">Webflow</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rating page -->
+        <div class="container-fluid  py-6 ptb-7">
+            <div class="container">
+                <p class="text-orange">Social proof</p>
+                <h1 class=" fw-bold mb-5">What clients say</h1>
+                <div class="row pt-7 d-flex ">
+                    
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card p-4 widthService servicePagebackroundcolor">
+                            <div class="d-flex gap-2   mb-4">
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                            </div>
+                            <p class="text-secondary">"Eliott delivered our redesign in record time and the quality blew us away. Our conversion rate jumped 28% in the first month. Absolutely recommend."</p>
+                            <div class="d-flex gap-2">
+                                <div style="width: 2.5rem; height: 2.5rem;"><img src="./img/r1.jpg" width="100%" height="100%" class="rounded-circle" alt=""></div>
+                                <div>
+                                    <p class="mb-0  " >Sarah Müller</p>
+                                    <p class=" text-muted small" >CPO, Novu</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card p-4 widthService bg-dark">
+                            <div class="d-flex gap-2   mb-4">
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                            </div>
+                            <p class="text-secondary">Working with Eliott is a dream. He asks the right questions, moves fast, and the final result always exceeds what we imagined. Our best hire of 2024."</p>
+                            <div class="d-flex gap-2">
+                                <div style="width: 2.5rem; height: 2.5rem;"><img src="./img/r2.jpg" width="100%" height="100%" class="rounded-circle" alt=""></div>
+                                <div>
+                                    <p class="mb-0 text-light " >Thomas Renault</p>
+                                    <p class="  text-secondary small" >Founder, Finlo</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card p-4 widthService servicePagebackroundcolor">
+                            <div class="d-flex gap-2   mb-4">
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                                <i class="fa-solid fa-star text-orange"></i>
+                            </div>
+                            <p class="text-secondary">"We had a tight deadline and a vague brief. Eliott turned both into a polished site in under two weeks. Clean code, zero hand-holding needed."</p>
+                            <div class="d-flex gap-2">
+                                <div style="width: 2.5rem; height: 2.5rem;"><img src="./img/r3.jpg" width="100%" height="100%" class="rounded-circle" alt=""></div>
+                                <div>
+                                    <p class="mb-0  " >Camille Dufresne</p>
+                                    <p class=" text-muted small" >Creative Director, Orea</p>
+                                </div>
+                            </div>
+                        </div> 
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- blog page -->
+        <div class="container-fluid servicePagebackroundcolor py-6 ptb-7">
+            <div class="container">
+                <p class="text-orange">THOUGHTS</p>
+                <h1 class="fw-bold">From the blog</h1>
+
+                <div class="row mt-5">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card hoverborder shadow " >
+                            <div style="height:13rem;">
+                                <img src="./img/b1.jpg" class="card-img-top object-fit-cover" width="100%" height="100%" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <div class="d-flex align-items-center gap-3">
+                                    <p class="small text-orange border rounded-pill  px-3 py-1 bg-lightOrange ">Design</p>
+                                    <p class="small">Mar 8,2025</p>
+                                </div>
+                                <h5 class="card-title">Why I ditched heavy CSS frameworks for Tailwind</h5>
+                                <p class="card-text">After years of fighting specificity wars, here's what finally convinced me to make the switch.</p>
+                                <a href="#" class="text-decoration-none "><p class="text-black text-hoverunderline">Read more <i class="fa-solid fa-arrow-right text-secondary text-black" style="font-size:13px;"></i></p></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card hoverborder shadow" >
+                            <div style="height:13rem;">
+                                <img src="./img/b2.jpg" class="card-img-top object-fit-cover" width="100%" height="100%" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <div class="d-flex align-items-center gap-3">
+                                    <p class="small text-orange border rounded-pill  px-3 py-1 bg-lightOrange ">Dev</p>
+                                    <p class="small">Feb 21,2025</p>
+                                </div>
+                                <h5 class="card-title">Building a design system from scratch in a weekend</h5>
+                                <p class="card-text">Tokens, components, docs — the process I follow to spin up a coherent system in 48 hours.</p>
+                                <a href="#" class="text-decoration-none "><p class="text-black text-hoverunderline">Read more <i class="fa-solid fa-arrow-right text-secondary text-black" style="font-size:13px;"></i></p></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card hoverborder shadow" >
+                            <div style="height:13rem;">
+                                <img src="./img/b3.jpg" class="card-img-top object-fit-cover" width="100%" height="100%" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <div class="d-flex align-items-center gap-3">
+                                    <p class="small text-orange border rounded-pill  px-3 py-1 bg-lightOrange ">Freelance</p>
+                                    <p class="small">Jan 14, 2025</p>
+                                </div>
+                                <h5 class="card-title">5 lessons from my first year of full-time freelancing</h5>
+                                <p class="card-text">Contracts, pricing, scope creep — the things nobody tells you before you go solo.</p>
+                                <a href="#" class="text-decoration-none "><p class="text-black text-hoverunderline">Read more <i class="fa-solid fa-arrow-right text-secondary text-black" style="font-size:13px;"></i></p></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+         </div>
+
+        <!--Get in touch -->
+        <div class="container-fluid get ptb-7 ">
+            <div class="row container  p-5 rounded-5  " style="background-color: rgb(24 24 27 );">
+                <div class="col-12 col-md-6 " >
+                    <p class="text-orange">GET IN TOUCH</p>
+                    <h1 class="fw-bold text-light " >Let's work <br> together</h1>
+                    <p class="mb-4 mt-3 text-secondary">I'm open to UI/UX and frontend missions, short or long-term. <br> Landing page, full product redesign, or just a second pair of <br> eyes — let's talk.</p>
+                    <div class="d-flex flex-column gap-4">
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightblack w-1 text-light"><i class="fa-regular fa-envelope fs-5 "></i></div>
+                            <p class="text-secondary mb-0">hello@eliott.dev</p>
+                        </div>
+
+                         <div class="d-flex gap-2" >
+                            <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightblack w-1 text-light"><i class="fa-brands fa-square-linkedin fs-4"></i></div>
+                            <p class="text-secondary mb-0">linkedin.com/in/eliott-dev</p>
+                        </div>
+
+                         <div class="d-flex gap-2">
+                            <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightblack w-1 text-light"><i class="fa-brands fa-square-github fs-4"></i></div>
+                            <p class="text-secondary mb-0">github.com/eliott-dev</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 ">
+                    <form >
+                        <div class="row">
+                        <div class="mb-3 col-12 col-md-6 ">
+                            <label for="exampleInputEmail1" class="form-label">Name<sup>*</sup></label>
+                            <input type="email" class="form-control bg-getblack " id="exampleInputEmail1" placeholder="jane Smith" aria-describedby="emailHelp">
+                        </div>
+                        <div class="mb-3 col-12 col-md-6">
+                            <label for="exampleInputEmail1" class="form-label">Email<sup>*</sup></label>
+                            <input type="email" class="form-control bg-getblack " id="exampleInputEmail1" placeholder="Jane@company.com" aria-describedby="emailHelp">
+                        </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Subject</label>
+                            <input type="password" class="form-control bg-getblack " placeholder="Project inquiry" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleFormControlTextarea1" class="form-label">Meesage<sup>*</sup></label>
+                            <textarea  class="form-control bg-getblack " id="exampleFormControlTextarea1"  rows="3" > </textarea>
+                        </div>
+                        <div class="d-flex justify-content-center mt-4">
+                           <button class="rounded-3 w-100 p-2 text-light bg-orange border-none">Send message <i class="fa-solid fa-arrow-right text-light " style="font-size:13px;"></i></button>
+                        </div>
+                    </form>
+
+
+
+                </div>
+            </div>
+        </div> 
+
+        <!-- footer -->
+         <div class="container-fluid get">
+            <div class="container d-flex justify-content-between text-secondary" >
+                <div >
+                    <p class="mb-0">© Eliott. All rights reserved.</p>
+                    <p>Developed by <span class="text-black">Laurent Begey</span> • Distributed by <span class="text-black">ThemeWagon</span></p>
+                </div>
+                <div>
+                    <p>Built with Tailwind CSS & Alpine.js</p>
+                </div>
+            </div>
+         </div>
+    </section>   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
