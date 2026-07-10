@@ -85,9 +85,9 @@
             background-color: rgb(88, 88, 88);
         }
         .bg-getblack{
-            background-color: rgb(63 63 70);
-            border-color: rgb(101, 101, 104);
-            opacity: 1;
+            --tw-bg-opacity: 1;
+             background-color: rgb(39 39 42 / var(--tw-bg-opacity, 1));
+             border-color: rgb(39 39 42 / var(--tw-bg-opacity, 1));
         }
         input::placeholder{
             color: rgb(246, 228, 228);
@@ -99,12 +99,36 @@
             color: black;
             text-decoration: underline black;
         }
-        
+        .form-input::placeholder{
+                --tw-text-opacity: 1;
+    color: rgb(154, 154, 154);
+        }
+        .topBtn{
+            position: fixed;
+            bottom: 8%;
+            right: 5%;
+            padding: 8px 10px ;
+            border: none;
+            background-color: rgb(255 107 43);
+            color: white;
+            display: none;
+            border-radius: 12px;
+        }
+        @media(max-width:1024px){
+            
+            .subcontainer{
+                padding: 2px 2px;
+                margin-bottom: 5rem;   
+            }    
+            .Home{
+                margin: 0;
+            }
+        }
     </style>
 </head>
 <body>
     <section class="container-fluid " >
-        <div class="py-6 sticky-top bg-light ">
+        <div class="py-6 sticky-top bg-light subcontainer">
             <div class="container">
                 <nav class="navbar navbar-expand-lg align-items-baseline " >
                     <a class="navbar-brand fw-bold  " href="#">eli<span class="text-orange">ott</span></a>
@@ -129,8 +153,9 @@
         </div>
 
         <!-- Home Page -->
-        <div class="container-fluid mb-6 py-6">
-            <div class="row container mt-6">
+        <div class="container-fluid mb-6 py-6 subcontainer">
+            <div class=" container  mt-6 Home">
+                <div class="row">
                 <div class="col-12 col-lg-7">
                     <p class="text-orange">AVAILABLE FOR WORK</p>
                     <h3 class="display-4 fw-bold mb-4">Hi, I'm <span class="text-orange">Eliott</span></h3>
@@ -164,32 +189,33 @@
                     </div>
                     
                 </div>
+                </div>
             </div>
         </div>
 
         <!-- Service Page -->
-        <div class="container-fluid  py-6 ptb-7" id="service">
+        <div class="container-fluid  py-6 ptb-7 subcontainer" id="service">
             <div class="container">
                 <p class="text-orange">SOCIAL PROFF</p>
                 <h1 class=" fw-bold mb-5">Services</h1>
-                <div class="row pt-7 d-flex ">
+                <div class="row pt-7 d-flex row-gap-5">
                     
                     <div class="col-12 col-md-6 col-lg-4">
-                        <div class="card p-4 widthService hoverborder shadow">
+                        <div class="card p-4 widthService hoverborder shadow"style="height:18rem;">
                             <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightOrange w-1 text-orange mb-4"><i class="fa-solid fa-desktop fs-5" ></i></div>
                             <h5 class="fw-bold">UI/UX Design</h5>
                             <p class="text-secondary">From wireframes to polished Figma prototypes. Intuitive, visually compelling interfaces that convert visitors into users and put usability first.</p>
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-lg-4">
-                        <div class="card p-4 widthService hoverborder shadow bg-dark">
+                        <div class="card p-4 widthService hoverborder shadow bg-dark " style="height:18rem;">
                             <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightOrange w-1 text-orange mb-4 "><i class="fa-solid fa-code fs-5"></i></div>
                             <h5 class="fw-bold text-light">Frontend Dev</h5>
                             <p class="text-secondary ">Production-grade code with Tailwind CSS and Alpine.js. Pixel-perfect, fully responsive, SEO-friendly and blazing fast — no bloat, no heavy frameworks.</p>
                         </div>
                     </div>
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <div class="card p-4 widthService hoverborder shadow">
+                    <div class="col-12 col-md-6 col-lg-4" >
+                        <div class="card p-4 widthService hoverborder shadow" style="height:18rem;">
                             <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightOrange w-1 text-orange mb-4"><i class="fa-solid fa-chart-pie fs-5"></i></div>
                             <h5 class="fw-bold">Landing Pages</h5>
                             <p class="text-secondary">High-converting pages for SaaS, apps and personal brands. Designed to communicate value instantly and drive action from the first scroll.</p>
@@ -202,7 +228,7 @@
          
 
         <!-- portfolio page -->
-        <div class="container-fluid py-6 ptb-7 " id="portfolio">
+        <div class="container-fluid py-6 ptb-7 subcontainer " id="portfolio">
             <div class="container">
                 <p class="text-orange">PORTFOLIO</p>
                 <div class="d-flex align-items-center justify-content-between">
@@ -265,7 +291,7 @@
         </div>
 
         <!-- About page -->
-        <div class="container-fluid py-6 ptb-7 servicePagebackroundcolor" id="about">
+        <div class="container-fluid py-6 ptb-7 servicePagebackroundcolor subcontainer" id="about">
             <div class="row  container">
                 <div class="col-12 col-md-6">
                     <div class="heightimg w-75">
@@ -280,14 +306,12 @@
 
                     <br>
                     <p>Stack & tools</p>
-                    <div class="d-flex gap-3">
+                    <div class="d-flex gap-3 flex-wrap">
                         <p class="small text-muted  border rounded-pill  px-3 py-1">Tailwind CSS</p>
                         <p class="small text-muted  border rounded-pill  px-3 py-1">Alpine.js</p>
                         <p class="small text-muted  border rounded-pill  px-3 py-1">Figma</p>
                         <p class="small text-muted  border rounded-pill  px-3 py-1">HTML / CSS</p>
                         <p class="small text-muted  border rounded-pill  px-3 py-1">JavaScript</p> 
-                    </div>
-                    <div class="d-flex gap-3">
                         <p class="small text-muted  border rounded-pill  px-3 py-1">Symfony</p>
                         <p class="small text-muted  border rounded-pill  px-3 py-1">Framer</p>
                         <p class="small text-muted  border rounded-pill  px-3 py-1">Webflow</p>
@@ -297,14 +321,14 @@
         </div>
 
         <!-- Rating page -->
-        <div class="container-fluid  py-6 ptb-7" id="rating">
+        <div class="container-fluid  py-6 ptb-7 subcontainer" id="rating">
             <div class="container">
                 <p class="text-orange">Social proof</p>
                 <h1 class=" fw-bold mb-5">What clients say</h1>
-                <div class="row pt-7 d-flex ">
+                <div class="row pt-7 d-flex row-gap-5">
                     
                     <div class="col-12 col-md-6 col-lg-4">
-                        <div class="card p-4 widthService servicePagebackroundcolor">
+                        <div class="card p-4 widthService servicePagebackroundcolor" style="height:18rem;">
                             <div class="d-flex gap-2   mb-4">
                                 <i class="fa-solid fa-star text-orange"></i>
                                 <i class="fa-solid fa-star text-orange"></i>
@@ -323,7 +347,7 @@
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-lg-4">
-                        <div class="card p-4 widthService bg-dark">
+                        <div class="card p-4 widthService bg-dark" style="height:18rem;">
                             <div class="d-flex gap-2   mb-4">
                                 <i class="fa-solid fa-star text-orange"></i>
                                 <i class="fa-solid fa-star text-orange"></i>
@@ -342,7 +366,7 @@
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-lg-4">
-                        <div class="card p-4 widthService servicePagebackroundcolor">
+                        <div class="card p-4 widthService servicePagebackroundcolor"style="height:18rem;">
                             <div class="d-flex gap-2   mb-4">
                                 <i class="fa-solid fa-star text-orange"></i>
                                 <i class="fa-solid fa-star text-orange"></i>
@@ -366,13 +390,13 @@
         </div>
 
         <!-- blog page -->
-        <div class="container-fluid servicePagebackroundcolor py-6 ptb-7" id="blog">
+        <div class="container-fluid servicePagebackroundcolor py-6 ptb-7 subcontainer" id="blog">
             <div class="container">
                 <p class="text-orange">THOUGHTS</p>
                 <h1 class="fw-bold">From the blog</h1>
 
                 <div class="row mt-5">
-                    <div class="col-12 col-md-6 col-lg-4">
+                    <div class="col-12 col-md-6 col-lg-4 ">
                         <div class="card hoverborder shadow " >
                             <div style="height:13rem;">
                                 <img src="./img/b1.jpg" class="card-img-top object-fit-cover" width="100%" height="100%" alt="...">
@@ -428,24 +452,25 @@
          </div>
 
         <!--Get in touch -->
-        <div class="container-fluid get ptb-7 " id="contact">
-            <div class="row container  p-5 rounded-5  " style="background-color: rgb(24 24 27 ); background-image: radial-gradient(circle at 98% 90%, rgba(255,107,53,0.2), transparent);">
+        <div class="container-fluid get ptb-7 subcontainer" id="contact">
+            <div class=" container  p-5 rounded-5  " style="background-color: rgb(24 24 27 ); background-image: radial-gradient(circle at 98% 90%, rgba(255,107,53,0.2), transparent);">
+                <div class="row">
                 <div class="col-12 col-md-6 " >
                     <p class="text-orange">GET IN TOUCH</p>
                     <h1 class="fw-bold text-light " >Let's work <br> together</h1>
                     <p class="mb-4 mt-3 text-secondary">I'm open to UI/UX and frontend missions, short or long-term. <br> Landing page, full product redesign, or just a second pair of <br> eyes — let's talk.</p>
                     <div class="d-flex flex-column gap-4">
-                        <div class="d-flex gap-2 align-items-center">
+                        <div class="d-flex gap-2  align-items-center">
                             <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightblack w-1 text-light"><i class="fa-regular fa-envelope fs-5 "></i></div>
                             <p class="text-secondary mb-0">hello@eliott.dev</p>
                         </div>
 
-                         <div class="d-flex gap-2" >
+                         <div class="d-flex gap-2 align-items-center" >
                             <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightblack w-1 text-light"><i class="fa-brands fa-square-linkedin fs-4"></i></div>
                             <p class="text-secondary mb-0">linkedin.com/in/eliott-dev</p>
                         </div>
 
-                         <div class="d-flex gap-2">
+                         <div class="d-flex gap-2 align-items-center">
                             <div class="d-flex align-items-center justify-content-center rounded-3 bg-lightblack w-1 text-light"><i class="fa-brands fa-square-github fs-4"></i></div>
                             <p class="text-secondary mb-0">github.com/eliott-dev</p>
                         </div>
@@ -456,20 +481,20 @@
                         <div class="row">
                         <div class="mb-3 col-12 col-md-6 ">
                             <label for="exampleInputEmail1" class="form-label">Name<sup>*</sup></label>
-                            <input type="email" class="form-control bg-getblack " id="exampleInputEmail1" placeholder="jane Smith" aria-describedby="emailHelp">
+                            <input type="email" class="form-control bg-getblack form-input " id="exampleInputEmail1" placeholder="jane Smith" aria-describedby="emailHelp">
                         </div>
                         <div class="mb-3 col-12 col-md-6">
                             <label for="exampleInputEmail1" class="form-label">Email<sup>*</sup></label>
-                            <input type="email" class="form-control bg-getblack " id="exampleInputEmail1" placeholder="Jane@company.com" aria-describedby="emailHelp">
+                            <input type="email" class="form-control bg-getblack form-input" id="exampleInputEmail1" placeholder="Jane@company.com" aria-describedby="emailHelp">
                         </div>
                         </div>
                         <div class="mb-3">
                             <label for="exampleInputPassword1" class="form-label">Subject</label>
-                            <input type="password" class="form-control bg-getblack " placeholder="Project inquiry" id="exampleInputPassword1">
+                            <input type="password" class="form-control bg-getblack form-input" placeholder="Project inquiry" id="exampleInputPassword1">
                         </div>
                         <div class="mb-3">
                             <label for="exampleFormControlTextarea1" class="form-label">Meesage<sup>*</sup></label>
-                            <textarea  class="form-control bg-getblack " id="exampleFormControlTextarea1"  rows="3" > </textarea>
+                            <textarea  class="form-control bg-getblack form-input " id="exampleFormControlTextarea1"  rows="3" > </textarea>
                         </div>
                         <div class="d-flex justify-content-center mt-4">
                            <button class="rounded-3 w-100 p-2 text-light bg-orange border-none">Send message <i class="fa-solid fa-arrow-right text-light " style="font-size:13px;"></i></button>
@@ -479,11 +504,12 @@
 
 
                 </div>
+                </div>
             </div>
         </div> 
 
         <!-- footer -->
-         <div class="container-fluid get">
+         <div class="container-fluid get subcontainer">
             <div class="container d-flex justify-content-between text-secondary" >
                 <div >
                     <p class="mb-0">© Eliott. All rights reserved.</p>
@@ -495,12 +521,14 @@
             </div>
          </div>
     </section>   
+    <button id="topBtn" class="topBtn"><i class="fa-solid fa-up-long"></i></button>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script>
         const navs=document.querySelectorAll('.nav-link');
         const sections=document.querySelectorAll('#service,#portfolio,#about,#rating,#blog,#contact');
         
-        
+        const topBtn=document.getElementById('topBtn');
 
         window.addEventListener('scroll',()=>{
             let current ='';
@@ -518,8 +546,19 @@
                     link.classList.add('active');
                 }
             });
+            if(window.scrollY>400){
+                topBtn.style.display="block";
+            }
+            else{
+                topBtn.style.display='none';
+            }
         })
-
+        topBtn.addEventListener('click',()=>{
+            window.scrollTo({
+                top:0,
+                behavior:"smooth"
+            })
+        })
         
     </script>
 </body>
